@@ -4,8 +4,8 @@
 - Serie ajedrez Reox Lab, mismo formato que los 6 vídeos
   anteriores (alfiles-torres, alfiles-caballos, caballos-torres,
   alfiles-damas, caballos-damas, torres-damas). Fuente original
-  de la serie: ChessBattles, IG `DgoAVbjuC6Y`, 2026-12-06.
-  El rey NO aparece en el reel original: es una extensión
+  de la serie: IG, 2026-12-06.
+  El rey NO aparece en : es una extensión
   pedida por Francisco el 2026-12-07 18:18 («saca otros de
   reyes contra las otras piezas»), para completar TODAS las
   parejas entre las 5 piezas (rey, dama, torre, alfil,

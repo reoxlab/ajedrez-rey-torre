@@ -47,4 +47,3 @@ El vídeo final se genera en `video/ajedrez-rey-torre-9x16-v100.mp4`. La pista d
 
 ## Referencias internas
 
-- Formato de origen de la serie: «Chess Armies» de ChessBattles ([Instagram `DgoAVbjuC6Y`](https://www.instagram.com/reel/DgoAVbjuC6Y/)), extendido para incluir el rey contra las demás piezas (`C(5,2) = 10` parejas).
